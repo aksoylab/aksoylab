@@ -6,7 +6,8 @@ The Aksoy Lab develops clinical AI tools and studies their external validation, 
 
 ### Research areas
 
-- Dermatology and wound care
+- Dermatology
+- Wound care
 - Oncology
 - Ophthalmology
 - Maternal and global health
